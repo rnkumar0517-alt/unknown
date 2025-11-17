@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head><title>Sum</title></head>
+<body style="text-align:center;">
+  <h2>Sum Calculator</h2>
+  <input id="x" type="number"> + 
+  <input id="y" type="number">
+  <button onclick="sum()">=</button>
+  <p id="r">Result: 0</p>
+  
+  <script>
+    function sum(){
+      r.innerText = 'Result: ' + (+x.value + +y.value);
+    }
+  </script>
+</body>
+</html>
